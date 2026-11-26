@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 changees made on the branch feature/alumni-registration before commiting
+=======
+changes made for branch feature/alumni-events before commiting
+>>>>>>> feature/alumni-events
